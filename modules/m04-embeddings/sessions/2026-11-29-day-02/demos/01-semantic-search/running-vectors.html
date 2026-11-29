@@ -1,0 +1,37 @@
+<div id="running-vectors">
+  <h2>Four runs from the same starting line</h2>
+  <svg width="300" height="298" role="img" aria-labelledby="running-vectors-title running-vectors-description">
+    <title id="running-vectors-title">Running directions on an east and north grid</title>
+    <desc id="running-vectors-description">A ends at 1 east and 2 north. B follows the same line to 2 east and 4 north. C runs one unit east and D runs one unit north, forming a right angle.</desc>
+    <defs>
+      <marker id="running-arrow" viewBox="0 0 10 10" markerWidth="4" markerHeight="4" refX="9" refY="5" orient="auto-start-reverse">
+        <path d="M 0 0 L 10 5 L 0 10 Z" fill="context-stroke"/>
+      </marker>
+    </defs>
+    <g stroke="var(--border)" fill="none">
+      <path d="M54 60H239 M54 104H239 M54 148H239 M54 192H239 M98 60V236 M142 60V236 M186 60V236 M230 60V236"/>
+    </g>
+    <g stroke="var(--muted-foreground)" fill="none">
+      <path d="M54 40V236H246"/>
+      <path d="M54 218H72V236"/>
+    </g>
+    <g stroke-linecap="round" fill="none" marker-end="url(#running-arrow)">
+      <line x1="54" y1="236" x2="142" y2="60" stroke="var(--viz-series-1)" stroke-width="4"/>
+      <line x1="54" y1="236" x2="98" y2="148" stroke="var(--viz-series-2)" stroke-width="3"/>
+      <line x1="54" y1="236" x2="98" y2="236" stroke="var(--viz-series-3)" stroke-width="3"/>
+      <line x1="54" y1="236" x2="54" y2="192" stroke="var(--viz-series-3)" stroke-width="3"/>
+    </g>
+    <circle cx="54" cy="236" r="4" fill="var(--foreground)"/>
+    <g fill="var(--foreground)">
+      <text x="153" y="64">B [2, 4]</text>
+      <text x="110" y="152">A [1, 2]</text>
+      <text x="110" y="231">C [1, 0]</text>
+      <text x="16" y="178">D [0, 1]</text>
+      <text x="28" y="257">Start</text>
+      <text x="206" y="265">East</text>
+      <text x="10" y="31">North</text>
+    </g>
+  </svg>
+  <p>A and B · Same direction · Cosine similarity 1</p>
+  <p>C and D · Right angle · Cosine similarity 0</p>
+</div>

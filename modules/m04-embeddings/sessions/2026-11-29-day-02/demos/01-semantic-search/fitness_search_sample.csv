@@ -1,0 +1,10 @@
+id,record_type,date,title,text
+P01,product,2025-01-08,TrailGrip Bottle,Insulated stainless steel bottle with a leakproof lid for outdoor workouts.
+P02,product,2025-02-10,FlexLoop Bands,Three resistance levels for strength training at home or on the go.
+P03,product,2025-03-03,CoreCloud Mat,Extra cushioning for floor exercises and yoga.
+C01,campaign,2025-01-15,New Year Strength,Email campaign promoting resistance bands for beginners building a home workout routine.
+C02,campaign,2025-05-20,Hydrate Outdoors,Summer social campaign featuring insulated bottles for trail runs and hikes.
+C03,campaign,2025-06-21,Stretch and Reset,International Yoga Day promotion featuring mats and straps for studio classes.
+F01,feedback,2025-06-02,Lid held up,My bag stayed dry even when the flask tipped over.
+F02,feedback,2025-06-10,Knees feel better,The padding makes kneeling during my routine more comfortable.
+F03,feedback,2025-06-14,Band rolls up,The light resistance band curls during side steps.

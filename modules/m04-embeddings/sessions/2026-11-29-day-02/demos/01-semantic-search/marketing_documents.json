@@ -1,0 +1,77 @@
+[
+  {
+    "id": "1",
+    "category": "Products",
+    "text": "Affordable jogging footwear for beginner runners"
+  },
+  {
+    "id": "2",
+    "category": "Products",
+    "text": "Cushioned marathon sneakers for first-time endurance athletes"
+  },
+  {
+    "id": "3",
+    "category": "Campaigns",
+    "text": "Partner with local running clubs to promote entry-level footwear"
+  },
+  {
+    "id": "4",
+    "category": "Feedback",
+    "text": "New runners value comfort and affordable prices"
+  },
+  {
+    "id": "5",
+    "category": "Campaigns",
+    "text": "Discount campaigns for marathon sneakers"
+  },
+  {
+    "id": "6",
+    "category": "Campaigns",
+    "text": "Short social media videos for fitness brands"
+  },
+  {
+    "id": "7",
+    "category": "Products",
+    "text": "Breathable cycling jerseys for summer rides"
+  },
+  {
+    "id": "8",
+    "category": "Feedback",
+    "text": "Cyclists prefer lightweight helmets"
+  },
+  {
+    "id": "9",
+    "category": "Campaigns",
+    "text": "Email promotions for repeat customers"
+  },
+  {
+    "id": "10",
+    "category": "Products",
+    "text": "Hydration bottles for endurance training"
+  },
+  {
+    "id": "11",
+    "category": "Feedback",
+    "text": "Customers request easy returns"
+  },
+  {
+    "id": "12",
+    "category": "Technology",
+    "text": "Cloud computing and virtual machines"
+  },
+  {
+    "id": "13",
+    "category": "Technology",
+    "text": "Database backup and recovery"
+  },
+  {
+    "id": "14",
+    "category": "Campaigns",
+    "text": "Community jogging events with footwear trials"
+  },
+  {
+    "id": "15",
+    "category": "Products",
+    "text": "Resistance bands for home workouts"
+  }
+]
