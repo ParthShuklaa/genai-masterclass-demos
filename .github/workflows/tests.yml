@@ -1,0 +1,46 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline-tests:
+    name: Offline demo tests
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      # Runs every demo folder that has a test_*.py file. These tests use only the
+      # Python standard library, so no model download or API key is needed.
+      - name: Run demo unit tests
+        run: |
+          set -e
+          found=0
+          for dir in $(find modules -name 'test_*.py' -exec dirname {} \; | sort -u); do
+            echo "::group::$dir"
+            (cd "$dir" && python -m unittest -v)
+            echo "::endgroup::"
+            found=1
+          done
+          if [ "$found" -eq 0 ]; then echo "No demo tests found"; exit 1; fi
+
+      - name: Run offline demo scripts
+        run: |
+          set -e
+          for script in $(find modules -name '0[12]_*.py' | sort); do
+            echo "Running $script"
+            (cd "$(dirname "$script")" && python "$(basename "$script")")
+          done
