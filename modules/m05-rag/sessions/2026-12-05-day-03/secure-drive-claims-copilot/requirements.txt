@@ -2,5 +2,5 @@ streamlit==1.69.0
 openai==3.76.1
 python-dotenv==1.2.4
 numpy==2.4.6
-scikit-learn==1.10.0
+scikit-learn==1.9.1
 sentence-transformers==5.7.0
