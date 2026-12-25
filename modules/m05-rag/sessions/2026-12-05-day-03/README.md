@@ -1,6 +1,10 @@
 # M05 RAG - 2026-12-05-day-03
 
-Session outline. Runnable materials are pending.
+## Run the demo
+
+Open the [SecureDrive Claims Copilot](secure-drive-claims-copilot/README.md): RAG over fictional motor-insurance clauses with citations, abstention and a two-step claim pre-check. It runs in offline mock mode without an API key.
+
+The policy assistant and multi-format ingestion notebooks below are not published here yet.
 
 ## Learning objectives
 

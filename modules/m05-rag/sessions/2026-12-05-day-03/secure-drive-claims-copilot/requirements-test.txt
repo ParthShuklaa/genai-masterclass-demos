@@ -1,0 +1,4 @@
+# Light install for the offline tests: no embedding model, no API key.
+numpy==2.4.6
+scikit-learn==1.9.1
+python-dotenv==1.2.4

@@ -1,0 +1,29 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: M04 semantic search (standard library only)
+        working-directory: modules/m04-embeddings/sessions/2026-11-29-day-02/demos/01-semantic-search
+        run: |
+          python 01_keyword_search.py
+          python 02_cosine_similarity.py
+          python -m unittest -v
+      - name: M05 claims copilot (offline mock, no API key)
+        working-directory: modules/m05-rag/sessions/2026-12-05-day-03/secure-drive-claims-copilot
+        run: |
+          pip install -r requirements-test.txt
+          python -m unittest -v
