@@ -10,4 +10,4 @@ Explain the path from documents to chunks to retrieved evidence to answers. Cite
 
 ## Sessions
 
-[2026-12-05-day-03](sessions/2026-12-05-day-03/README.md) (Outline)
+[2026-12-05-day-03](sessions/2026-12-05-day-03/README.md) (Runnable: claims copilot)
